@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Blood Bank Management System
 
 This workspace contains a full-stack Blood Bank Management System.
@@ -62,3 +63,7 @@ Open the site at the local Vite URL shown in the terminal.
 - `PUT /api/requests/:id`
 - `DELETE /api/requests/:id`
 - `GET /api/dashboard/statistics`
+=======
+# Web-developmemt-Project
+Blood Bank Management System is a full-stack web application for managing donors, blood inventory, and blood requests. It includes secure admin login, donor management, inventory tracking, request processing, and dashboard analytics. Built using React, Node.js, Express, and MySQL.
+>>>>>>> d1001b9bc80e50ad0f2044fc95db1cad3c0e9d13
