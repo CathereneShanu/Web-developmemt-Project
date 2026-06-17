@@ -1,0 +1,81 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-content {
+  flex: 1;
+}
+
+.hero-banner {
+  background: linear-gradient(135deg, #dc2626, #b91c1c 60%, #f8fafc 60%);
+  color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 3rem 2rem;
+  margin-bottom: 2rem;
+}
+
+.hero-banner .badge {
+  font-size: 0.85rem;
+}
+
+.hero-banner h1 {
+  font-size: clamp(2.5rem, 4vw, 4rem);
+}
+
+.hero-banner p {
+  max-width: 700px;
+}
+
+.form-card,
+.dashboard-panel,
+.card-compact {
+  background: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+
+.card-compact {
+  min-height: 170px;
+}
+
+.section-title {
+  margin-bottom: 1.25rem;
+}
+
+.blood-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #991b1b;
+  background: rgba(220, 38, 38, 0.1);
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.footer-custom {
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.footer-custom a {
+  color: #f8fafc;
+}
+
+.navbar-custom {
+  background: #ffffff;
+}
+
+.badge-status {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 768px) {
+  .hero-banner {
+    padding: 2rem 1.25rem;
+  }
+}
